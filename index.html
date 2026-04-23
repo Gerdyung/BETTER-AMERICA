@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <div class="header">
+        <img src="Image/photo_6003856451924855722_y (1).jpg" alt="2">
+        <span class="services">
+            <a href="http://">Home</a>
+            <a href="http://">About</a>
+            <a href="contact.html">Contact</a>
+        </span>
+        <h1>Better <br> Ameri<span class="active">ca</span></h1>
+    </div>
+
+    <div class="about">
+        <h2>Supporting Veterans, Patriots, <br> and services Members Affected by <br>the Current Iran War.</h2>
+        <p>Every Donation Helps</p>
+        <div class="btn-wrap">
+            <a href="contact.html" class="con-btn">Donate Here!</a>
+        </div>
+        <h4><strong>Goal:</strong>$150,000 to support Veterans</h4>
+
+        <section class="gallery">
+            <h2>Our Heroes in Action</h2>
+            <div class="gallery-grid">
+                <img src="Image/Snapbuy.jpg" alt="1">
+                <img src="Image/photo_6003856451924855723_y.jpg" alt="1">
+            </div>
+        </section>
+        <br>
+        <span class="programs">
+            <div class="prog">
+
+                <h3>Mental Health Counseling</h3>
+            </div>
+            <div class="prog">
+                <h3>Emergency aid</h3>
+            </div>
+            <div class="prog">
+                <h3>Housing Assistance</h3>
+            </div>
+            <div class="prog">
+                <h3>Food Assistance</h3>
+            </div>
+            <div class="prog">
+                <h3>Family Support</h3>
+            </div>
+            <div class="prog">
+                <h3>Patriot Reintegration
+                </h3>
+            </div>
+        </span>
+        <div class="blog">
+            <h2>News & Blog</h2>
+            <a
+                href="https://www.firstpost.com/world/iran-israel-war-live-updates-jerusalem-sirens-missile-attack-lebanon-strikes-saudi-intercepts-uae-news-liveblog-13988216.html">Click
+                to check news!</a> <br>
+            <a
+                href="https://www.yahoo.com/news/world/live/iran-live-updates-3-ships-struck-near-strait-of-hormuz-as-war-enters-12th-day-142632338.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuYmluZy5jb20v&guce_referrer_sig=AQAAAAQYyK2fSWpFSeqWYVCoHFIUYX5P12iO3S0FKp2sZlQdEphmH68SPfr6aIjzcEUkyESEIcT2gdEpE0SK3e6o0wPx83F9-5r0enxmnMaeElTeyusgTVtFIE75iP9Pa73XV9zl27kjhre37yyx4eJRqj00T9xsNeaFvRhgaWWf-iBW">Click
+                to check news!</a>
+        </div>
+    </div>
+    <footer>&cong; US PENTAGON 2026</footer>
+    <style>
+        body {
+            padding: 0px;
+            margin: 0px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .header {
+            background: url('Image/140b03c6cc513a7d3a6f74e1c5f21de2.jpg');
+            padding: 3em;
+        }
+
+        .header img {
+            height: 60px;
+            width: 60px;
+            object-fit: cover;
+            border: 2px solid red;
+            border-radius: 50%;
+        }
+
+        .header h1 {
+            font-family: monospace;
+            font-size: 39px;
+            color: rgb(24, 12, 129);
+        }
+
+        .header h1 span {
+            color: rgb(192, 38, 38);
+        }
+
+        .services {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .services a {
+            color: rgb(206, 36, 36);
+            text-decoration: none;
+            margin: 0;
+        }
+
+        .about {
+            background-color: black;
+            color: antiquewhite;
+            padding: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about h2 {
+            text-align: center;
+        }
+
+        .about p {
+            text-align: center;
+            color: red;
+        }
+
+        .about h4 {
+            text-align: center;
+            color: blue;
+        }
+
+        .about strong {
+            font-size: 20px;
+            color: antiquewhite;
+        }
+
+        img {
+            width: 150px;
+            margin-bottom: 15px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        .address {
+            text-align: center;
+            color: red;
+        }
+
+        .btn-wrap {
+            text-align: center;
+            margin: 2rem;
+        }
+
+        .con-btn {
+            display: inline-block;
+            padding: 16px;
+            background-color: antiquewhite;
+            color: red;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .programs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1em;
+        }
+
+        .prog {
+            background-color: antiquewhite;
+            color: black;
+            padding: 1em;
+            border-radius: 10px;
+            margin: 1em;
+            box-shadow: 0 0 10px rgba(212, 6, 6, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .programs {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .programs {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .gallery-grid img {
+                height: 240px;
+            }
+
+            .btn-wrap {
+                margin: 1.5rem;
+                padding: 0rem;
+            }
+
+            .con-btn {
+                padding: 16px;
+                font-size: 15px;
+                width: 100%;
+                max-width: none;
+            }
+        }
+
+        .blog a {
+            text-decoration: none;
+            color: antiquewhite;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</body>
+
+</html>
